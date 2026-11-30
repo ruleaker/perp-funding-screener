@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-11-29 17:02 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1441**_
+_Last update: **2026-11-30 08:48 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1441**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | 哈基米 | bitget | +444.90% |
-| 2 | KORU | bitget | +379.97% |
-| 3 | KORU | okx | +361.62% |
-| 4 | SNXX | okx | +297.92% |
-| 5 | CSOPSK2LHKD | bitget | +288.42% |
-| 6 | SNXX | bitget | +288.09% |
-| 7 | MSTU | bitget | +257.98% |
-| 8 | SKUU | bitget | +245.94% |
-| 9 | SOXL | bitget | +215.61% |
-| 10 | CSOPSS2LHKD | bitget | +207.83% |
+| 1 | H100 | okx | +682.52% |
+| 2 | AGPU | okx | +275.88% |
+| 3 | ZHIPUHKD | bitget | +173.89% |
+| 4 | KBHKD | bitget | +172.68% |
+| 5 | UP | okx | +169.29% |
+| 6 | TWST | okx | +157.52% |
+| 7 | SHAZ | bitget | +137.53% |
+| 8 | FIGHT | bitget | +110.49% |
+| 9 | SHAZ | okx | +108.98% |
+| 10 | ZHIPU | okx | +75.37% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | THE | bitget | -391.02% |
-| 2 | MMT | bitget | -352.70% |
-| 3 | MMT | okx | -351.74% |
-| 4 | BLUR | okx | -279.04% |
-| 5 | SKDD | bitget | -270.14% |
-| 6 | BLUR | bitget | -266.30% |
-| 7 | ESP | bitget | -262.03% |
-| 8 | ESP | okx | -237.08% |
-| 9 | CFG | bitget | -227.65% |
-| 10 | SOXS | bitget | -221.63% |
+| 1 | EUL | bitget | -1973.30% |
+| 2 | UNITREE | okx | -1095.00% |
+| 3 | UNITREE | bitget | -610.35% |
+| 4 | EWZS | okx | -516.61% |
+| 5 | BOTZ | bitget | -393.87% |
+| 6 | HANMI | bitget | -346.13% |
+| 7 | NAVER | bitget | -328.06% |
+| 8 | HANMI | okx | -301.00% |
+| 9 | SKDD | bitget | -295.76% |
+| 10 | CYPH | okx | -286.97% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | RAM | +167.28% | bitget | +190.20% | okx | +22.92% |
-| 2 | SKDD | +151.76% | okx | -118.38% | bitget | -270.14% |
-| 3 | SKUU | +138.85% | bitget | +245.94% | okx | +107.08% |
-| 4 | MSTU | +131.97% | bitget | +257.98% | okx | +126.01% |
-| 5 | ME | +131.23% | bitget | -41.72% | okx | -172.95% |
-| 6 | SKHY | +117.77% | bitget | +109.17% | okx | -8.60% |
-| 7 | MUU | +111.40% | bitget | +204.66% | okx | +93.26% |
-| 8 | SKHYNIX | +95.48% | okx | +125.27% | bitget | +29.78% |
-| 9 | INTW | +91.25% | bitget | +127.46% | okx | +36.21% |
-| 10 | KR200 | +81.96% | okx | +81.96% | bitget | +0.00% |
+| 1 | H100 | +677.05% | okx | +682.52% | bitget | +5.47% |
+| 2 | EWZS | +516.61% | bitget | +0.00% | okx | -516.61% |
+| 3 | UNITREE | +484.65% | bitget | -610.35% | okx | -1095.00% |
+| 4 | SKDD | +295.76% | okx | +0.00% | bitget | -295.76% |
+| 5 | CYPH | +286.97% | bitget | +0.00% | okx | -286.97% |
+| 6 | AGPU | +275.88% | okx | +275.88% | bitget | +0.00% |
+| 7 | SKHYNIX | +242.86% | bitget | +27.27% | okx | -215.59% |
+| 8 | TWST | +157.52% | okx | +157.52% | bitget | +0.00% |
+| 9 | BWET | +148.73% | bitget | +0.00% | okx | -148.73% |
+| 10 | HUT | +135.53% | bitget | +0.00% | okx | -135.53% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
