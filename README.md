@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-11-30 08:48 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1441**_
+_Last update: **2026-12-01 07:08 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1445**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | H100 | okx | +682.52% |
-| 2 | AGPU | okx | +275.88% |
-| 3 | ZHIPUHKD | bitget | +173.89% |
-| 4 | KBHKD | bitget | +172.68% |
-| 5 | UP | okx | +169.29% |
-| 6 | TWST | okx | +157.52% |
-| 7 | SHAZ | bitget | +137.53% |
-| 8 | FIGHT | bitget | +110.49% |
-| 9 | SHAZ | okx | +108.98% |
-| 10 | ZHIPU | okx | +75.37% |
+| 1 | H100 | okx | +845.88% |
+| 2 | SKDD | bitget | +273.31% |
+| 3 | XIAOMI | okx | +209.72% |
+| 4 | WUXIBIO | okx | +196.33% |
+| 5 | UP | okx | +171.08% |
+| 6 | INFY | bitget | +157.24% |
+| 7 | MEITUAN | bitget | +152.75% |
+| 8 | MEITUAN | okx | +146.43% |
+| 9 | AGPU | okx | +134.15% |
+| 10 | XIAOMI | bitget | +98.77% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | EUL | bitget | -1973.30% |
-| 2 | UNITREE | okx | -1095.00% |
-| 3 | UNITREE | bitget | -610.35% |
-| 4 | EWZS | okx | -516.61% |
-| 5 | BOTZ | bitget | -393.87% |
-| 6 | HANMI | bitget | -346.13% |
-| 7 | NAVER | bitget | -328.06% |
-| 8 | HANMI | okx | -301.00% |
-| 9 | SKDD | bitget | -295.76% |
-| 10 | CYPH | okx | -286.97% |
+| 1 | ACE | bitget | -1457.12% |
+| 2 | EUL | bitget | -1390.10% |
+| 3 | QTUM | bitget | -644.74% |
+| 4 | VANA | okx | -561.50% |
+| 5 | VANA | bitget | -537.54% |
+| 6 | GAS | okx | -495.61% |
+| 7 | GAS | bitget | -479.06% |
+| 8 | BERA | okx | -429.48% |
+| 9 | NAVER | bitget | -396.61% |
+| 10 | BERA | bitget | -381.94% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | H100 | +677.05% | okx | +682.52% | bitget | +5.47% |
-| 2 | EWZS | +516.61% | bitget | +0.00% | okx | -516.61% |
-| 3 | UNITREE | +484.65% | bitget | -610.35% | okx | -1095.00% |
-| 4 | SKDD | +295.76% | okx | +0.00% | bitget | -295.76% |
-| 5 | CYPH | +286.97% | bitget | +0.00% | okx | -286.97% |
-| 6 | AGPU | +275.88% | okx | +275.88% | bitget | +0.00% |
-| 7 | SKHYNIX | +242.86% | bitget | +27.27% | okx | -215.59% |
-| 8 | TWST | +157.52% | okx | +157.52% | bitget | +0.00% |
-| 9 | BWET | +148.73% | bitget | +0.00% | okx | -148.73% |
-| 10 | HUT | +135.53% | bitget | +0.00% | okx | -135.53% |
+| 1 | H100 | +840.40% | okx | +845.88% | bitget | +5.47% |
+| 2 | EWZS | +354.63% | bitget | +0.00% | okx | -354.63% |
+| 3 | QTUM | +305.44% | okx | -339.29% | bitget | -644.74% |
+| 4 | RIVER | +282.40% | bitget | -22.67% | okx | -305.06% |
+| 5 | SKDD | +263.54% | bitget | +273.31% | okx | +9.77% |
+| 6 | BOT | +225.61% | bitget | +0.00% | okx | -225.61% |
+| 7 | BWET | +192.10% | bitget | +0.00% | okx | -192.10% |
+| 8 | APLD | +166.93% | bitget | -74.46% | okx | -241.39% |
+| 9 | HUT | +161.03% | bitget | +0.00% | okx | -161.03% |
+| 10 | UNITREE | +152.37% | bitget | -149.80% | okx | -302.17% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
