@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-12-03 10:26 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1457**_
+_Last update: **2026-12-04 08:58 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1456**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | ILMN | okx | +700.30% |
-| 2 | H100 | okx | +513.66% |
-| 3 | SPIR | bitget | +410.95% |
-| 4 | QNTSTOCK | bitget | +237.62% |
-| 5 | NET | bitget | +210.46% |
-| 6 | XNDU | bitget | +206.96% |
-| 7 | SHLD | okx | +199.70% |
-| 8 | PANW | bitget | +175.42% |
-| 9 | URNM | okx | +157.15% |
-| 10 | XMR | bitget | +142.79% |
+| 1 | SKDD | bitget | +484.10% |
+| 2 | KIOXIA | bitget | +477.75% |
+| 3 | INFY | bitget | +343.28% |
+| 4 | VICR | okx | +187.75% |
+| 5 | KR200 | okx | +181.12% |
+| 6 | XIAOMI | okx | +126.55% |
+| 7 | ANTD | bitget | +109.72% |
+| 8 | CGNX | okx | +109.66% |
+| 9 | XIAOMI | bitget | +105.78% |
+| 10 | UVXY | okx | +105.49% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | ARQQ | bitget | -1095.00% |
-| 2 | BNC | bitget | -909.29% |
-| 3 | MEME | okx | -760.78% |
-| 4 | MEME | bitget | -748.98% |
-| 5 | MSTU | bitget | -664.23% |
-| 6 | FWDI | bitget | -570.60% |
-| 7 | CYPH | bitget | -550.13% |
-| 8 | MINIMAX | okx | -513.42% |
-| 9 | MINIMAX | bitget | -450.81% |
-| 10 | VANA | okx | -410.74% |
+| 1 | CKB | bitget | -1327.47% |
+| 2 | EVAA | bitget | -1240.31% |
+| 3 | BIGTIME | okx | -1095.00% |
+| 4 | BIGTIME | bitget | -881.26% |
+| 5 | STABLE | bitget | -744.60% |
+| 6 | RARE | bitget | -716.35% |
+| 7 | KORU | bitget | -625.35% |
+| 8 | MOVE | okx | -562.29% |
+| 9 | MOVE | bitget | -547.28% |
+| 10 | KORU | okx | -412.13% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | MSTU | +697.87% | okx | +33.64% | bitget | -664.23% |
-| 2 | FWDI | +567.59% | okx | -3.01% | bitget | -570.60% |
-| 3 | CYPH | +550.13% | okx | +0.00% | bitget | -550.13% |
-| 4 | H100 | +508.19% | okx | +513.66% | bitget | +5.47% |
-| 5 | VANA | +318.54% | bitget | -92.20% | okx | -410.74% |
-| 6 | NET | +210.46% | bitget | +210.46% | okx | +0.00% |
-| 7 | PANW | +175.42% | bitget | +175.42% | okx | +0.00% |
-| 8 | EWZS | +159.13% | bitget | +0.00% | okx | -159.13% |
-| 9 | URNM | +157.15% | okx | +157.15% | bitget | +0.00% |
-| 10 | SECZ | +130.09% | okx | +0.00% | bitget | -130.09% |
+| 1 | STABLE | +685.92% | okx | -58.68% | bitget | -744.60% |
+| 2 | SKDD | +441.55% | bitget | +484.10% | okx | +42.55% |
+| 3 | KIOXIA | +431.19% | bitget | +477.75% | okx | +46.56% |
+| 4 | MSTU | +370.91% | okx | +13.50% | bitget | -357.41% |
+| 5 | AMDL | +326.21% | okx | -20.46% | bitget | -346.68% |
+| 6 | BOT | +324.29% | bitget | -66.58% | okx | -390.87% |
+| 7 | BWET | +215.03% | bitget | +0.00% | okx | -215.03% |
+| 8 | BIGTIME | +213.74% | bitget | -881.26% | okx | -1095.00% |
+| 9 | KORU | +213.23% | okx | -412.13% | bitget | -625.35% |
+| 10 | LYTE | +190.09% | okx | +0.00% | bitget | -190.09% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
