@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-12-06 17:20 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1458**_
+_Last update: **2026-12-07 08:43 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1458**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | MSTU | bitget | +402.63% |
-| 2 | NVDL | bitget | +351.39% |
-| 3 | MINIMAX | okx | +295.23% |
-| 4 | MSTU | okx | +243.16% |
-| 5 | KORU | bitget | +242.21% |
-| 6 | KORU | okx | +225.61% |
-| 7 | MSTR | bitget | +215.28% |
-| 8 | NVDL | okx | +204.61% |
-| 9 | NVDA | okx | +187.66% |
-| 10 | MINIMAXHKD | bitget | +169.72% |
+| 1 | MSTU | bitget | +313.61% |
+| 2 | GTLB | okx | +163.47% |
+| 3 | SOXS | bitget | +153.19% |
+| 4 | QNT | okx | +133.47% |
+| 5 | STRC | okx | +127.59% |
+| 6 | INFY | bitget | +106.54% |
+| 7 | GIGADEVICE | bitget | +106.11% |
+| 8 | STRC | bitget | +100.19% |
+| 9 | INTW | bitget | +99.54% |
+| 10 | URNM | okx | +96.44% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | 1000XEC | bitget | -1371.49% |
-| 2 | CKB | bitget | -649.12% |
-| 3 | H100 | okx | -451.29% |
-| 4 | WOO | okx | -413.85% |
-| 5 | VANA | okx | -211.33% |
-| 6 | BIGTIME | okx | -199.76% |
-| 7 | MEME | bitget | -188.34% |
-| 8 | MEME | okx | -186.23% |
-| 9 | WOO | bitget | -169.51% |
-| 10 | VANA | bitget | -160.31% |
+| 1 | SAPIEN | bitget | -1258.37% |
+| 2 | EWZS | okx | -1095.00% |
+| 3 | SAPIEN | okx | -1095.00% |
+| 4 | NG | okx | -661.03% |
+| 5 | MSTU | okx | -649.61% |
+| 6 | KORU | bitget | -549.03% |
+| 7 | CYPH | okx | -538.11% |
+| 8 | 1000XEC | bitget | -506.77% |
+| 9 | SKUU | bitget | -504.47% |
+| 10 | RAM | bitget | -418.95% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | H100 | +456.76% | bitget | +5.47% | okx | -451.29% |
-| 2 | WOO | +244.34% | bitget | -169.51% | okx | -413.85% |
-| 3 | MSTU | +159.47% | bitget | +402.63% | okx | +243.16% |
-| 4 | BIGTIME | +152.79% | bitget | -46.98% | okx | -199.76% |
-| 5 | NVDL | +146.78% | bitget | +351.39% | okx | +204.61% |
-| 6 | MINIMAX | +128.35% | okx | +295.23% | bitget | +166.88% |
-| 7 | SOXS | +103.56% | okx | -12.62% | bitget | -116.18% |
-| 8 | RAM | +102.55% | bitget | +106.87% | okx | +4.32% |
-| 9 | SKUU | +97.53% | bitget | +127.02% | okx | +29.49% |
-| 10 | AAOI | +93.82% | okx | +125.36% | bitget | +31.54% |
+| 1 | EWZS | +1095.00% | bitget | +0.00% | okx | -1095.00% |
+| 2 | MSTU | +963.22% | bitget | +313.61% | okx | -649.61% |
+| 3 | CYPH | +538.11% | bitget | +0.00% | okx | -538.11% |
+| 4 | KORU | +536.43% | okx | -12.61% | bitget | -549.03% |
+| 5 | RAM | +411.91% | okx | -7.03% | bitget | -418.95% |
+| 6 | SKUU | +311.71% | okx | -192.76% | bitget | -504.47% |
+| 7 | SPCH | +255.49% | bitget | +0.00% | okx | -255.49% |
+| 8 | AMC | +251.94% | bitget | +21.46% | okx | -230.47% |
+| 9 | H100 | +205.49% | bitget | +5.47% | okx | -200.02% |
+| 10 | GTLB | +163.47% | okx | +163.47% | bitget | +0.00% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
