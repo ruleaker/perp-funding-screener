@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-12-17 06:18 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1479**_
+_Last update: **2026-12-17 15:15 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1479**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | H100 | okx | +635.71% |
-| 2 | GPRO | okx | +370.01% |
-| 3 | NANYA | bitget | +264.88% |
-| 4 | SFP | bitget | +235.10% |
-| 5 | SOFTBANK | okx | +232.55% |
-| 6 | MSTU | bitget | +183.96% |
-| 7 | NIO | okx | +179.76% |
-| 8 | EVAA | bitget | +175.97% |
-| 9 | BOT | okx | +157.68% |
-| 10 | ETHW | bitget | +132.82% |
+| 1 | ZCSH | bitget | +302.00% |
+| 2 | CYPH | okx | +297.29% |
+| 3 | KR200 | okx | +159.55% |
+| 4 | CSOPSK2LHKD | bitget | +150.56% |
+| 5 | CSOPSS2LHKD | bitget | +138.19% |
+| 6 | CXMT | okx | +130.93% |
+| 7 | TWST | bitget | +112.89% |
+| 8 | JELLYJELLY | okx | +108.85% |
+| 9 | NKE | okx | +107.49% |
+| 10 | CXMT | bitget | +106.76% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | NOT | bitget | -2190.00% |
-| 2 | NOT | okx | -1095.00% |
-| 3 | MPWR | okx | -648.77% |
-| 4 | NAVER | bitget | -606.08% |
-| 5 | BTW | okx | -531.43% |
-| 6 | NAVER | okx | -437.82% |
-| 7 | EDEN | okx | -408.37% |
-| 8 | BARD | bitget | -316.56% |
-| 9 | BARD | okx | -314.55% |
-| 10 | EWZS | okx | -311.43% |
+| 1 | EGLD | bitget | -1445.40% |
+| 2 | EGLD | okx | -1095.00% |
+| 3 | DAMD | bitget | -949.91% |
+| 4 | ANDD | bitget | -879.94% |
+| 5 | BTW | okx | -750.60% |
+| 6 | QUBT | bitget | -707.48% |
+| 7 | NOT | bitget | -485.09% |
+| 8 | ANUU | bitget | -349.85% |
+| 9 | JMKE | bitget | -341.09% |
+| 10 | XNDU | bitget | -313.06% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | NOT | +1095.00% | okx | -1095.00% | bitget | -2190.00% |
-| 2 | H100 | +630.24% | okx | +635.71% | bitget | +5.47% |
-| 3 | BTW | +376.38% | bitget | -155.05% | okx | -531.43% |
-| 4 | GPRO | +370.01% | okx | +370.01% | bitget | +0.00% |
-| 5 | EWZS | +311.43% | bitget | +0.00% | okx | -311.43% |
-| 6 | EIDO | +252.42% | bitget | +0.00% | okx | -252.42% |
-| 7 | SOFTBANK | +217.99% | okx | +232.55% | bitget | +14.56% |
-| 8 | INFQ | +202.25% | bitget | +0.00% | okx | -202.25% |
-| 9 | MSTU | +183.96% | bitget | +183.96% | okx | +0.00% |
-| 10 | NIO | +179.76% | okx | +179.76% | bitget | +0.00% |
+| 1 | DAMD | +949.91% | okx | +0.00% | bitget | -949.91% |
+| 2 | ANDD | +879.94% | okx | +0.00% | bitget | -879.94% |
+| 3 | BTW | +594.13% | bitget | -156.48% | okx | -750.60% |
+| 4 | NOT | +395.11% | okx | -89.97% | bitget | -485.09% |
+| 5 | EGLD | +350.40% | okx | -1095.00% | bitget | -1445.40% |
+| 6 | CYPH | +287.76% | okx | +297.29% | bitget | +9.53% |
+| 7 | ANUU | +208.10% | okx | -141.76% | bitget | -349.85% |
+| 8 | POET | +165.34% | okx | +0.00% | bitget | -165.34% |
+| 9 | KR200 | +159.55% | okx | +159.55% | bitget | +0.00% |
+| 10 | MEME | +138.99% | bitget | -31.65% | okx | -170.64% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
