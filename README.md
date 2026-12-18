@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-12-17 20:40 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1479**_
+_Last update: **2026-12-18 05:42 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1479**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | BAND | okx | +1095.00% |
-| 2 | KR200 | okx | +284.41% |
-| 3 | CSOPSK2LHKD | bitget | +213.42% |
-| 4 | CSOPSS2LHKD | bitget | +206.85% |
-| 5 | ZHONGJI | bitget | +157.90% |
-| 6 | JELLYJELLY | okx | +153.40% |
-| 7 | ZHIPUHKD | bitget | +126.36% |
-| 8 | ZHIPU | okx | +123.19% |
-| 9 | ZHIPU | bitget | +115.85% |
-| 10 | SIREN | bitget | +113.22% |
+| 1 | JELLYJELLY | okx | +196.86% |
+| 2 | NIO | okx | +170.31% |
+| 3 | BILI | okx | +161.90% |
+| 4 | SKDD | bitget | +144.98% |
+| 5 | EVAA | bitget | +143.23% |
+| 6 | FOLKS | bitget | +126.80% |
+| 7 | RUM | okx | +110.59% |
+| 8 | XVG | bitget | +105.45% |
+| 9 | CRML | okx | +100.28% |
+| 10 | GTLB | okx | +91.30% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | EGLD | bitget | -1093.80% |
-| 2 | BWET | bitget | -928.78% |
-| 3 | BTW | okx | -716.00% |
-| 4 | EGLD | okx | -484.96% |
-| 5 | NOT | okx | -306.85% |
-| 6 | NOT | bitget | -275.50% |
-| 7 | AMDL | bitget | -230.61% |
-| 8 | STRN | okx | -199.84% |
-| 9 | BTW | bitget | -189.65% |
-| 10 | AMDL | okx | -186.76% |
+| 1 | BTW | okx | -790.55% |
+| 2 | EGLD | bitget | -667.62% |
+| 3 | CP | okx | -663.21% |
+| 4 | EWZS | okx | -628.99% |
+| 5 | CP | bitget | -519.14% |
+| 6 | NAVER | bitget | -501.18% |
+| 7 | AXIS | bitget | -412.92% |
+| 8 | NAVER | okx | -362.95% |
+| 9 | EGLD | okx | -343.18% |
+| 10 | NOT | bitget | -336.16% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | BAND | +1084.05% | okx | +1095.00% | bitget | +10.95% |
-| 2 | BWET | +920.85% | okx | -7.93% | bitget | -928.78% |
-| 3 | EGLD | +608.83% | okx | -484.96% | bitget | -1093.80% |
-| 4 | BTW | +526.34% | bitget | -189.65% | okx | -716.00% |
-| 5 | KR200 | +284.41% | okx | +284.41% | bitget | +0.00% |
-| 6 | AXIS | +120.01% | okx | +5.47% | bitget | -114.54% |
-| 7 | ZHONGJI | +112.74% | bitget | +157.90% | okx | +45.15% |
-| 8 | SAMSUNG | +109.73% | okx | +111.92% | bitget | +2.19% |
-| 9 | NIO | +102.94% | okx | +102.94% | bitget | +0.00% |
-| 10 | MEME | +93.53% | bitget | -20.80% | okx | -114.34% |
+| 1 | EWZS | +628.99% | bitget | +0.00% | okx | -628.99% |
+| 2 | BTW | +622.13% | bitget | -168.41% | okx | -790.55% |
+| 3 | EIDO | +331.76% | bitget | +0.00% | okx | -331.76% |
+| 4 | EGLD | +324.44% | okx | -343.18% | bitget | -667.62% |
+| 5 | SKDD | +319.91% | bitget | +144.98% | okx | -174.93% |
+| 6 | ANUU | +270.77% | bitget | +0.00% | okx | -270.77% |
+| 7 | MSTU | +230.71% | okx | +44.56% | bitget | -186.15% |
+| 8 | JP225 | +218.01% | okx | +0.00% | bitget | -218.01% |
+| 9 | NIO | +170.31% | okx | +170.31% | bitget | +0.00% |
+| 10 | TWLO | +168.01% | bitget | +0.00% | okx | -168.01% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
