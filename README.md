@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-12-19 14:26 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1478**_
+_Last update: **2026-12-19 19:55 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1478**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | JELLYJELLY | okx | +171.11% |
-| 2 | TRUTH | okx | +153.90% |
-| 3 | SIREN | bitget | +128.01% |
-| 4 | BEAT | okx | +95.65% |
-| 5 | JCT | bitget | +81.03% |
-| 6 | JCT | okx | +80.62% |
-| 7 | SONIC | bitget | +75.23% |
-| 8 | KGEN | okx | +72.93% |
-| 9 | CT | bitget | +66.03% |
-| 10 | 0G | okx | +65.75% |
+| 1 | TRUTH | okx | +153.63% |
+| 2 | JCT | bitget | +138.96% |
+| 3 | H100 | okx | +137.07% |
+| 4 | JCT | okx | +111.60% |
+| 5 | SIREN | bitget | +84.64% |
+| 6 | CELR | bitget | +79.28% |
+| 7 | FOLKS | bitget | +65.48% |
+| 8 | INIT | okx | +65.38% |
+| 9 | LUNA | okx | +62.59% |
+| 10 | CTR | bitget | +51.46% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | BTW | okx | -668.26% |
-| 2 | BARD | okx | -478.68% |
-| 3 | O | bitget | -415.11% |
-| 4 | O | okx | -413.76% |
-| 5 | AXIS | bitget | -408.33% |
-| 6 | STRN | okx | -366.60% |
-| 7 | INIT | okx | -309.06% |
-| 8 | INIT | bitget | -288.86% |
-| 9 | EGLD | bitget | -268.06% |
-| 10 | CP | bitget | -213.42% |
+| 1 | BTW | okx | -1095.00% |
+| 2 | AXIS | bitget | -453.11% |
+| 3 | BTW | bitget | -432.85% |
+| 4 | INIT | bitget | -346.24% |
+| 5 | O | okx | -283.94% |
+| 6 | NES | okx | -268.92% |
+| 7 | O | bitget | -267.18% |
+| 8 | BARD | okx | -233.73% |
+| 9 | CP | bitget | -229.73% |
+| 10 | STRN | okx | -223.69% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | BTW | +508.94% | bitget | -159.32% | okx | -668.26% |
-| 2 | BARD | +300.41% | bitget | -178.27% | okx | -478.68% |
-| 3 | AXIS | +255.19% | okx | -153.13% | bitget | -408.33% |
-| 4 | EGLD | +183.64% | okx | -84.41% | bitget | -268.06% |
-| 5 | BAND | +165.93% | okx | -10.91% | bitget | -176.84% |
-| 6 | GALA | +98.15% | bitget | -30.77% | okx | -128.92% |
-| 7 | CP | +97.25% | okx | -116.17% | bitget | -213.42% |
-| 8 | BEAT | +90.18% | okx | +95.65% | bitget | +5.47% |
-| 9 | NOT | +89.85% | bitget | -105.67% | okx | -195.52% |
-| 10 | H100 | +83.54% | bitget | +5.47% | okx | -78.07% |
+| 1 | BTW | +662.15% | bitget | -432.85% | okx | -1095.00% |
+| 2 | AXIS | +413.00% | okx | -40.12% | bitget | -453.11% |
+| 3 | INIT | +411.62% | okx | +65.38% | bitget | -346.24% |
+| 4 | BARD | +183.69% | bitget | -50.04% | okx | -233.73% |
+| 5 | H100 | +131.60% | okx | +137.07% | bitget | +5.47% |
+| 6 | PI | +113.05% | bitget | -39.75% | okx | -152.79% |
+| 7 | EGLD | +110.05% | okx | -82.12% | bitget | -192.17% |
+| 8 | ESP | +91.81% | bitget | +5.47% | okx | -86.34% |
+| 9 | CP | +86.49% | okx | -143.24% | bitget | -229.73% |
+| 10 | OP | +76.14% | bitget | +10.95% | okx | -65.19% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
