@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-12-20 14:43 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1478**_
+_Last update: **2026-12-20 20:12 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1478**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | INX | bitget | +249.44% |
-| 2 | GRIFFAIN | bitget | +185.82% |
-| 3 | BEAT | okx | +94.29% |
-| 4 | FOLKS | bitget | +87.93% |
-| 5 | XDP | okx | +85.64% |
-| 6 | YFI | okx | +74.60% |
-| 7 | 牛来 | bitget | +72.38% |
-| 8 | SIREN | bitget | +68.66% |
-| 9 | PROM | bitget | +67.78% |
-| 10 | ONE | okx | +67.71% |
+| 1 | H100 | okx | +960.44% |
+| 2 | ETHW | bitget | +133.37% |
+| 3 | KIOXIA | okx | +110.28% |
+| 4 | ETHW | okx | +110.16% |
+| 5 | DNA | okx | +95.64% |
+| 6 | APR | okx | +86.70% |
+| 7 | GRIFFAIN | bitget | +85.52% |
+| 8 | TRUTH | okx | +82.03% |
+| 9 | CAP | bitget | +78.84% |
+| 10 | KORU | okx | +76.81% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | EGLD | bitget | -670.47% |
-| 2 | O | bitget | -475.23% |
-| 3 | O | okx | -462.66% |
-| 4 | STRN | okx | -367.07% |
-| 5 | EGLD | okx | -329.79% |
-| 6 | BARD | okx | -312.18% |
-| 7 | UNITAS | bitget | -234.66% |
-| 8 | WOO | okx | -178.95% |
-| 9 | MMT | bitget | -168.63% |
-| 10 | BARD | bitget | -153.63% |
+| 1 | EGLD | bitget | -393.76% |
+| 2 | STRN | okx | -381.37% |
+| 3 | O | bitget | -358.39% |
+| 4 | O | okx | -327.63% |
+| 5 | WOO | bitget | -230.61% |
+| 6 | WOO | okx | -214.29% |
+| 7 | BARD | okx | -196.10% |
+| 8 | EGLD | okx | -195.14% |
+| 9 | MMT | bitget | -158.78% |
+| 10 | NOT | okx | -149.19% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | EGLD | +340.67% | okx | -329.79% | bitget | -670.47% |
-| 2 | INIT | +200.46% | okx | +55.48% | bitget | -144.98% |
-| 3 | BARD | +158.55% | bitget | -153.63% | okx | -312.18% |
-| 4 | BEAT | +84.44% | okx | +94.29% | bitget | +9.86% |
-| 5 | 0G | +73.82% | bitget | +5.47% | okx | -68.34% |
-| 6 | WOO | +68.36% | bitget | -110.59% | okx | -178.95% |
-| 7 | CRO | +62.65% | bitget | +10.95% | okx | -51.70% |
-| 8 | H100 | +61.82% | bitget | +5.47% | okx | -56.34% |
-| 9 | ONE | +59.39% | okx | +67.71% | bitget | +8.32% |
-| 10 | BREV | +55.86% | okx | +61.33% | bitget | +5.47% |
+| 1 | H100 | +954.97% | okx | +960.44% | bitget | +5.47% |
+| 2 | EGLD | +198.62% | okx | -195.14% | bitget | -393.76% |
+| 3 | BARD | +105.44% | bitget | -90.67% | okx | -196.10% |
+| 4 | INIT | +103.93% | okx | -10.39% | bitget | -114.32% |
+| 5 | APR | +81.23% | okx | +86.70% | bitget | +5.47% |
+| 6 | NOT | +77.24% | bitget | -71.94% | okx | -149.19% |
+| 7 | BIGTIME | +72.80% | bitget | +5.47% | okx | -67.33% |
+| 8 | TLT | +72.78% | okx | +72.78% | bitget | +0.00% |
+| 9 | TRUST | +60.76% | okx | +66.23% | bitget | +5.47% |
+| 10 | LAB | +59.71% | okx | +65.19% | bitget | +5.47% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
