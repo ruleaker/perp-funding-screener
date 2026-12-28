@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-12-27 20:51 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1485**_
+_Last update: **2026-12-28 07:08 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1485**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | H100 | okx | +642.27% |
-| 2 | KBLAMINATES | okx | +163.91% |
-| 3 | ARC | bitget | +153.52% |
-| 4 | CROSS | bitget | +109.50% |
-| 5 | FOLKS | bitget | +92.75% |
-| 6 | GRVT | bitget | +76.21% |
-| 7 | ARIA | bitget | +59.68% |
-| 8 | POWER | bitget | +54.86% |
-| 9 | 哈基米 | bitget | +54.86% |
-| 10 | KGEN | okx | +54.22% |
+| 1 | EWZS | okx | +710.35% |
+| 2 | GIGADEVICE | bitget | +431.87% |
+| 3 | KBLAMINATES | okx | +255.59% |
+| 4 | GIGADEV | okx | +250.27% |
+| 5 | XIAOMI | okx | +196.23% |
+| 6 | GPRO | bitget | +165.45% |
+| 7 | CRML | bitget | +159.21% |
+| 8 | HANMI | bitget | +157.35% |
+| 9 | BX | okx | +156.83% |
+| 10 | SKDD | bitget | +141.25% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | INIT | okx | -847.39% |
-| 2 | THE | bitget | -651.63% |
-| 3 | SAHARA | bitget | -612.98% |
-| 4 | SAHARA | okx | -392.38% |
-| 5 | ID | bitget | -342.63% |
-| 6 | BIGTIME | okx | -340.24% |
-| 7 | BIGTIME | bitget | -326.64% |
-| 8 | CRO | okx | -202.87% |
-| 9 | CRO | bitget | -180.57% |
-| 10 | MOVE | okx | -158.71% |
+| 1 | SAHARA | bitget | -995.68% |
+| 2 | THE | bitget | -856.62% |
+| 3 | BWET | okx | -734.90% |
+| 4 | SAHARA | okx | -597.06% |
+| 5 | H100 | okx | -532.09% |
+| 6 | HOLO | bitget | -509.72% |
+| 7 | FLEX | okx | -484.05% |
+| 8 | INIT | okx | -355.80% |
+| 9 | BTW | okx | -328.45% |
+| 10 | LGELECTRONICS | bitget | -321.60% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | INIT | +896.34% | bitget | +48.95% | okx | -847.39% |
-| 2 | H100 | +636.79% | okx | +642.27% | bitget | +5.47% |
-| 3 | SAHARA | +220.60% | okx | -392.38% | bitget | -612.98% |
-| 4 | ROBO | +105.79% | bitget | +5.47% | okx | -100.32% |
-| 5 | GRT | +96.84% | bitget | +9.42% | okx | -87.43% |
-| 6 | GLM | +80.71% | bitget | -21.24% | okx | -101.95% |
-| 7 | GMX | +70.32% | bitget | +10.95% | okx | -59.37% |
-| 8 | GALA | +67.09% | okx | -59.28% | bitget | -126.36% |
-| 9 | LPT | +66.36% | bitget | +5.47% | okx | -60.88% |
-| 10 | MET | +65.75% | bitget | +5.47% | okx | -60.27% |
+| 1 | EWZS | +792.03% | okx | +710.35% | bitget | -81.69% |
+| 2 | BWET | +734.90% | bitget | +0.00% | okx | -734.90% |
+| 3 | H100 | +537.57% | bitget | +5.47% | okx | -532.09% |
+| 4 | CRML | +450.76% | bitget | +159.21% | okx | -291.55% |
+| 5 | INIT | +412.08% | bitget | +56.28% | okx | -355.80% |
+| 6 | SAHARA | +398.62% | okx | -597.06% | bitget | -995.68% |
+| 7 | JD | +300.14% | bitget | +0.00% | okx | -300.14% |
+| 8 | BTW | +273.48% | bitget | -54.97% | okx | -328.45% |
+| 9 | GPRO | +271.63% | bitget | +165.45% | okx | -106.18% |
+| 10 | MSTU | +271.44% | okx | -12.71% | bitget | -284.15% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
