@@ -3,7 +3,7 @@
 > Cross-venue perpetual funding rate screener. Auto-updated every 8 hours via GitHub Actions.
 
 <!-- BEGIN:STAMP -->
-_Last update: **2026-12-31 16:36 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1483**_
+_Last update: **2027-01-01 07:24 UTC**  ·  Venues: binance · bybit · okx · bitget  ·  Pairs scanned: **1483**_
 <!-- END:STAMP -->
 
 Funding rates reveal positioning skew long before price tells the story. When perps trade rich to spot, longs pay shorts — and that flow has a cost of carry that compounds. Cross-venue divergence tells you where positioning is most stretched and where the cheap-borrow / expensive-borrow opportunities live.
@@ -17,16 +17,16 @@ Longs are paying the most premium on these markets.
 <!-- BEGIN:TOP_HIGH -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | ZCSH | bitget | +437.01% |
-| 2 | CROSS | bitget | +219.99% |
-| 3 | BWET | bitget | +211.99% |
-| 4 | H100 | okx | +169.09% |
-| 5 | ANDD | bitget | +143.66% |
-| 6 | BNC | bitget | +94.50% |
-| 7 | DNA | okx | +85.07% |
-| 8 | SIREN | bitget | +70.30% |
-| 9 | DAMD | bitget | +67.12% |
-| 10 | NVDL | okx | +63.04% |
+| 1 | H100 | okx | +603.84% |
+| 2 | KBLAMINATES | okx | +485.63% |
+| 3 | INFY | bitget | +371.20% |
+| 4 | CROSS | bitget | +118.48% |
+| 5 | 牛来 | bitget | +117.93% |
+| 6 | INX | bitget | +98.99% |
+| 7 | JCT | okx | +82.45% |
+| 8 | RECALL | bitget | +73.91% |
+| 9 | DNA | okx | +68.72% |
+| 10 | JCT | bitget | +65.92% |
 <!-- END:TOP_HIGH -->
 
 ## Lowest annualized funding
@@ -36,16 +36,16 @@ Shorts are paying the most premium on these markets — often a contrarian long-
 <!-- BEGIN:TOP_LOW -->
 | Rank | Symbol | Venue | Funding (annualized) |
 |------|--------|-------|---------------------:|
-| 1 | MINA | bitget | -1033.24% |
-| 2 | SPIR | bitget | -841.07% |
-| 3 | CYPH | bitget | -812.60% |
-| 4 | CYPH | okx | -746.57% |
-| 5 | AGPU | bitget | -660.50% |
-| 6 | MINA | okx | -449.42% |
-| 7 | ARC | bitget | -433.51% |
-| 8 | RED | bitget | -399.24% |
-| 9 | ENJ | okx | -392.70% |
-| 10 | PROVE | bitget | -365.84% |
+| 1 | MINA | bitget | -463.08% |
+| 2 | PROVE | bitget | -413.25% |
+| 3 | ARC | bitget | -407.56% |
+| 4 | AXIS | okx | -354.16% |
+| 5 | AXIS | bitget | -307.04% |
+| 6 | BIGTIME | okx | -303.00% |
+| 7 | PROVE | okx | -229.44% |
+| 8 | MINA | okx | -216.87% |
+| 9 | RED | bitget | -208.27% |
+| 10 | ZKP | okx | -195.65% |
 <!-- END:TOP_LOW -->
 
 ## Biggest cross-venue spreads
@@ -55,16 +55,16 @@ Same symbol, different venue. Large spreads can indicate routing inefficiency, l
 <!-- BEGIN:TOP_SPREADS -->
 | Rank | Symbol | Spread | High venue | High rate | Low venue | Low rate |
 |------|--------|-------:|------------|----------:|-----------|---------:|
-| 1 | AGPU | +594.65% | okx | -65.85% | bitget | -660.50% |
-| 2 | MINA | +583.82% | okx | -449.42% | bitget | -1033.24% |
-| 3 | ANUU | +262.69% | okx | +0.00% | bitget | -262.69% |
-| 4 | BWET | +252.18% | bitget | +211.99% | okx | -40.19% |
-| 5 | H100 | +163.61% | okx | +169.09% | bitget | +5.47% |
-| 6 | PROVE | +157.51% | okx | -208.33% | bitget | -365.84% |
-| 7 | ANDD | +143.66% | bitget | +143.66% | okx | +0.00% |
-| 8 | O | +135.69% | bitget | -45.77% | okx | -181.46% |
-| 9 | BSP | +122.54% | bitget | +0.00% | okx | -122.54% |
-| 10 | SSPC | +95.86% | bitget | +0.00% | okx | -95.86% |
+| 1 | H100 | +598.37% | okx | +603.84% | bitget | +5.47% |
+| 2 | MINA | +246.20% | okx | -216.87% | bitget | -463.08% |
+| 3 | BIGTIME | +240.92% | bitget | -62.09% | okx | -303.00% |
+| 4 | PROVE | +183.81% | okx | -229.44% | bitget | -413.25% |
+| 5 | TAO | +79.02% | bitget | +5.47% | okx | -73.55% |
+| 6 | RECALL | +68.44% | bitget | +73.91% | okx | +5.47% |
+| 7 | KORU | +61.93% | okx | +61.93% | bitget | +0.00% |
+| 8 | CRO | +57.01% | bitget | +10.95% | okx | -46.06% |
+| 9 | BTW | +53.53% | bitget | +7.66% | okx | -45.87% |
+| 10 | GALA | +51.27% | bitget | -3.83% | okx | -55.10% |
 <!-- END:TOP_SPREADS -->
 
 ## How to read this
